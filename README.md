@@ -21,7 +21,7 @@ Dense Layer: 100 units (ReLU).
 
 Output: Softmax (10 classes).
 
-# 2. Deep CNN (Optimized)
+# 2. Deep CNN 
 Layer 1: 32 filters for basic pattern recognition + MaxPooling.
 
 Layer 2: 64 filters to capture complex pattern combinations + MaxPooling.
